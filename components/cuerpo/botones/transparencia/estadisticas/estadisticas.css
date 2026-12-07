@@ -1,0 +1,262 @@
+.st-view-wrapper {
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  color: #1e293b;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  animation: st-fade-in 0.35s ease-in-out;
+}
+
+.st-hero {
+  min-height: 270px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 20px;
+  color: #fff;
+  text-align: center;
+  background:
+    linear-gradient(rgba(7, 16, 38, 0.75), rgba(7, 16, 38, 0.82)),
+    url('../../../../../assets/images/banner.jpg') center 44% / cover no-repeat,
+    #172554;
+}
+
+.st-hero-title {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: clamp(36px, 4vw, 48px);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.st-breadcrumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #e2e8f0;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.st-breadcrumb a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.st-breadcrumb a:hover {
+  color: #60a5fa;
+}
+
+.st-breadcrumb span:first-of-type {
+  color: #a855f7;
+  font-weight: 700;
+}
+
+.st-content {
+  padding: 18px 24px 96px;
+  background: #fff;
+}
+
+.st-page-heading {
+  max-width: 1080px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.st-page-heading > span {
+  color: #0f67f6;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.st-page-heading h2 {
+  margin: 5px 0 0;
+  color: #111;
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.st-heading-underline {
+  display: block;
+  width: 58px;
+  height: 3px;
+  margin: 14px auto 0;
+  background: #0f67f6;
+}
+
+.st-intro {
+  max-width: 1120px;
+  margin: 28px auto 66px;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.st-statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 42px 28px;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.st-statistic {
+  min-width: 0;
+}
+
+.st-statistic-card {
+  display: flex;
+  min-height: 76px;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+  padding: 16px 22px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 5px 24px rgba(15, 23, 42, 0.08);
+}
+
+.st-statistic-icon {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  background: #f0edff;
+  color: #7c3aed;
+}
+
+.st-statistic-icon i {
+  font-size: 25px;
+}
+
+.st-statistic-card h3 {
+  margin: 0;
+  color: #172b4d;
+  font-size: 18px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.st-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.st-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #626262;
+  font-size: 14px;
+  line-height: 1.65;
+  text-align: left;
+}
+
+.st-table th,
+.st-table td {
+  padding: 13px 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.st-table thead th {
+  color: #626262;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.st-table tbody th {
+  width: 18%;
+  font-weight: 500;
+  vertical-align: middle;
+}
+
+.st-table tbody td:last-child {
+  width: 25%;
+}
+
+.st-statistic-wide {
+  grid-column: 1 / -1;
+}
+
+.st-graduates-table tbody td:first-of-type {
+  width: 72%;
+}
+
+@keyframes st-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .st-statistics-grid {
+    grid-template-columns: 1fr;
+    max-width: 620px;
+    gap: 38px;
+  }
+
+  .st-statistic-wide {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .st-hero {
+    min-height: 230px;
+    padding: 48px 18px;
+  }
+
+  .st-content {
+    padding: 26px 16px 70px;
+  }
+
+  .st-page-heading > span {
+    font-size: 17px;
+  }
+
+  .st-page-heading h2 {
+    font-size: 29px;
+  }
+
+  .st-intro {
+    margin: 24px auto 44px;
+    font-size: 15px;
+  }
+
+  .st-statistic-card {
+    margin-bottom: 18px;
+    padding: 14px 16px;
+  }
+
+  .st-statistic-card h3 {
+    font-size: 16px;
+  }
+
+  .st-table {
+    min-width: 500px;
+    font-size: 13px;
+  }
+}
+
+body:has(#estadisticasSection[style*="display: block"]) #mainHeader {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+}
+
+body:has(#estadisticasSection[style*="display: block"]) #mainContent {
+  padding-top: 106px;
+}

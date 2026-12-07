@@ -1,0 +1,210 @@
+.dg-view-wrapper {
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  color: #111827;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  animation: dg-fade-in 0.35s ease-in-out;
+}
+
+.dg-hero {
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 20px;
+  color: #fff;
+  text-align: center;
+  background:
+    linear-gradient(rgba(7, 16, 38, 0.75), rgba(7, 16, 38, 0.82)),
+    url('../../../../../assets/images/banner.jpg') center 44% / cover no-repeat,
+    #172554;
+}
+
+.dg-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.dg-hero-title {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: clamp(36px, 4.2vw, 50px);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.dg-breadcrumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #e2e8f0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.dg-breadcrumb a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.dg-breadcrumb a:hover {
+  color: #60a5fa;
+}
+
+.dg-breadcrumb span:first-of-type {
+  color: #a855f7;
+  font-weight: 700;
+}
+
+.dg-content {
+  position: relative;
+  padding: 24px 24px 110px;
+  background:
+    radial-gradient(circle at 5% 95%, rgba(59, 130, 246, 0.09) 0 3px, transparent 4px),
+    #fff;
+}
+
+.dg-heading {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.dg-heading-kicker {
+  color: #0f67f6;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.dg-heading h2 {
+  margin: 2px 0 0;
+  color: #111;
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.dg-heading-underline {
+  display: block;
+  width: 58px;
+  height: 3px;
+  margin: 11px auto 0;
+  background: #0f67f6;
+}
+
+.dg-intro {
+  max-width: 1120px;
+  margin: 28px auto 64px;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.75;
+  text-align: justify;
+}
+
+.dg-documents-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: center;
+  align-items: center;
+  gap: 14px 72px;
+  max-width: 940px;
+  margin: 0 auto;
+}
+
+.dg-document-link {
+  display: inline-flex;
+  min-height: 54px;
+  width: fit-content;
+  min-width: 250px;
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 15px 24px;
+  border-radius: 4px;
+  background: linear-gradient(110deg, #1d2fd1, #0876f7);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dg-document-link:hover,
+.dg-document-link:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 16px rgba(15, 103, 246, 0.24);
+}
+
+.dg-document-plus {
+  flex: 0 0 auto;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.dg-document-link:last-child {
+  grid-column: 1 / -1;
+}
+
+@keyframes dg-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 640px) {
+  .dg-hero {
+    min-height: 260px;
+    padding: 52px 18px;
+  }
+
+  .dg-content {
+    padding: 30px 18px 72px;
+  }
+
+  .dg-heading h2 {
+    font-size: 36px;
+  }
+
+  .dg-intro {
+    margin: 26px auto 42px;
+    font-size: 15px;
+    text-align: left;
+  }
+
+  .dg-documents-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .dg-document-link {
+    width: min(100%, 340px);
+    min-width: 0;
+  }
+
+  .dg-document-link:last-child {
+    grid-column: auto;
+  }
+}
+
+body:has(#documentosDeGestionSection[style*="display: block"]) #mainHeader {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+}
+
+body:has(#documentosDeGestionSection[style*="display: block"]) #mainContent {
+  padding-top: 106px;
+}
