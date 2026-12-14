@@ -136,8 +136,8 @@
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.dg-document-link:hover,
-.dg-document-link:focus-visible {
+a.dg-document-link:hover,
+a.dg-document-link:focus-visible {
   transform: translateY(-2px);
   box-shadow: 0 7px 16px rgba(15, 103, 246, 0.24);
 }

@@ -162,12 +162,12 @@
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.biblioteca-card:hover {
+a.biblioteca-card:hover {
   transform: translateY(-3px);
   box-shadow: 0 12px 35px rgba(15, 23, 42, 0.2);
 }
 
-.biblioteca-card:focus-visible {
+a.biblioteca-card:focus-visible {
   outline: 3px solid #60a5fa;
   outline-offset: 3px;
 }

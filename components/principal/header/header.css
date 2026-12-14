@@ -101,7 +101,7 @@
   padding: 2px 4px;
 }
 
-.header-social-link:hover {
+a.header-social-link:hover {
   color: #1877f2;
   transform: translateY(-1px);
 }

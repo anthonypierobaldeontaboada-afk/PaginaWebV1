@@ -144,7 +144,7 @@
   border-radius: 6px;
 }
 
-.footer-social-btn:hover {
+a.footer-social-btn:hover {
   color: #1877f2;
   transform: translateY(-2px);
   filter: drop-shadow(0 0 10px rgba(24, 119, 242, 0.4));
@@ -185,7 +185,7 @@
   transition: color 0.2s ease;
 }
 
-.footer-info-link:hover {
+a.footer-info-link:hover {
   color: var(--footer-accent-cyan);
 }
 
