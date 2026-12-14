@@ -122,18 +122,6 @@
   min-height: 76px;
   align-items: center;
   justify-content: center;
-  text-decoration: none;
-  transition: transform 0.2s ease;
-}
-
-.links-minedu-item:hover {
-  transform: translateY(-3px);
-}
-
-.links-minedu-item:focus-visible,
-.links-institutional-button:focus-visible {
-  outline: 3px solid #60a5fa;
-  outline-offset: 4px;
 }
 
 .links-minedu-item img {
@@ -161,7 +149,6 @@
   min-height: 46px;
   align-items: center;
   justify-content: center;
-  gap: 9px;
   padding: 0 18px;
   border-radius: 4px;
   background: linear-gradient(135deg, #1027c7, #0879ff);
@@ -169,18 +156,6 @@
   color: #fff;
   font-size: 13px;
   font-weight: 800;
-  text-decoration: none;
-  transition: box-shadow 0.2s ease, transform 0.2s ease;
-}
-
-.links-institutional-button:hover {
-  box-shadow: 0 6px 15px rgba(18, 54, 194, 0.25);
-  transform: translateY(-2px);
-}
-
-.links-institutional-button span:last-child {
-  font-size: 18px;
-  line-height: 1;
 }
 
 @keyframes links-institucionales-fade-in {
